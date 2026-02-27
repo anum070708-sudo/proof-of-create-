@@ -1,0 +1,8 @@
+{
+  "name": "proofofcreate",
+  "version": "1.0.0",
+  "description": "Proof of Create Web3 Hackathon Project",
+  "scripts": {
+    "start": "npx http-server"
+  }
+}
